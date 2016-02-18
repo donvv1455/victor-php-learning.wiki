@@ -1,0 +1,1 @@
+I am actually learning PHP because that's the programming language I would like to use for my final project. I am also learning PHP to be a better php programmer.  
